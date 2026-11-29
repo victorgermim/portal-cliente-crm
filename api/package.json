@@ -1,0 +1,13 @@
+{
+  "name": "portal-cliente-api",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --env-file=.env --watch src/server.mjs"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}

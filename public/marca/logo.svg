@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="Empresa Exemplo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#c06cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#ffffff">EX</text>
+  <text x="76" y="30" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Empresa</text>
+  <text x="76" y="54" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#cbd5e1">Exemplo</text>
+</svg>
